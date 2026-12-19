@@ -1,0 +1,51 @@
+city,state,lower_shift_1mi,baseline_25mi,upper_shift_1mi
+New York,NY,169,182,193
+Chicago,IL,136,149,157
+Minneapolis,MN,113,120,123
+Philadelphia,PA,107,115,120
+Louisville,KY,113,115,117
+Long Beach,CA,77,82,86
+Kansas City,MO,72,77,82
+Detroit,MI,74,75,75
+Fort Worth,TX,62,69,69
+Los Angeles,CA,64,67,72
+Milwaukee,WI,56,61,65
+Oakland,CA,56,59,60
+Dallas,TX,55,58,64
+Washington,DC,52,53,54
+Columbus,OH,47,50,52
+Atlanta,GA,48,50,51
+Indianapolis,IN,46,49,53
+Seattle,WA,47,49,52
+Miami,FL,42,43,46
+Portland,OR,41,42,46
+Charlotte,NC,39,41,43
+Denver,CO,37,39,39
+Omaha,NE,34,38,40
+Oklahoma City,OK,32,35,36
+San Antonio,TX,33,34,37
+Houston,TX,29,33,38
+Tulsa,OK,28,33,33
+Austin,TX,31,32,33
+Aurora,CO,30,30,30
+Tampa,FL,27,28,28
+Nashville,TN,25,27,28
+Memphis,TN,24,26,30
+Boston,MA,24,25,25
+San Jose,CA,24,24,28
+Raleigh,NC,23,24,26
+Phoenix,AZ,16,18,18
+San Diego,CA,16,16,17
+Sacramento,CA,14,14,14
+Mesa,AZ,11,12,12
+Albuquerque,NM,9,10,11
+Fresno,CA,10,10,11
+El Paso,TX,9,9,9
+Colorado Springs,CO,8,9,10
+Jacksonville,FL,7,8,9
+Baltimore,MD,6,7,10
+Virginia Beach,VA,5,5,5
+Bakersfield,CA,3,5,5
+Tucson,AZ,4,4,4
+Las Vegas,NV,3,3,3
+San Francisco,CA,1,1,1
