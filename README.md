@@ -17,3 +17,7 @@ Run `python3 summarize.py` from this directory. The example requires only the Py
 ## Sources and method
 
 QuickWhere, December 2026. The 50-city selection uses [U.S. Census Bureau population estimates](https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html) checked against the top 15 table, [QuickFacts](https://www.census.gov/quickfacts/) and [CensusEasy](https://censuseasy.com/rankings/largest-population-cities). Geography comes from [Census TIGERweb](https://tigerweb.geo.census.gov/tigerweb/) internal points for 19,729 incorporated places and 33,791 ZCTAs. Coordinates use four decimal places. Great-circle distance uses an Earth radius of 6,371,008.8 m. Round distance to the nearest meter before comparing inclusively with miles × 1,609.344. States differ in incorporation practices. ZCTAs approximate ZIP Codes. A Census internal point can be far from downtown.
+
+## Reuse
+
+The three CSVs and standalone Python example are dedicated to the public domain under [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). See [LICENSE](LICENSE). No attribution is required. If you cite the study, please include the radius and origin coordinates.
